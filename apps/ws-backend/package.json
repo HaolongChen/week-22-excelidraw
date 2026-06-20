@@ -10,7 +10,7 @@
   "dependencies": {
     "@types/jsonwebtoken": "^9.0.7",
     "jsonwebtoken": "^9.0.2",
-    "ws": "^8.18.0",
+    "ws": "^8.21.0",
     "@repo/db": "workspace:*"
   },
   "devDependencies": {
